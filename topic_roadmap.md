@@ -1,0 +1,103 @@
+source -> [developers, DBA(sql), IT/Ops(Terraform)]
+
+- this gets maintained by SOURCE CONTROL MANAGEMENT (git,github,AzureRepo)
+- CI -> continuous integration -> build 
+
+ - build
+  - compile code
+  - unit tests
+  - static code analysis
+  - generate sql scripts
+  - testing the scripts
+  - check infra config
+  - code quality checks (SonarQube)
+  - security scanning
+  - build artifacts (zip, jar, dll, docker images)
+  - publish artifacts to Azure Artifacts
+
+- CD -> continuous delivery -> Release
+  - release
+   - deploy to staging
+   - Integration tests
+   - Deploy infra config files
+   - smoke tests
+   - deploy to production
+   - health checks
+   - rollback capability
+   - approval gates
+
+- Azure DevOps Pipeline Components
+ - Agents
+  - Microsoft-hosted agents
+  - Self-hosted agents
+  - Agent pools
+ - Triggers
+  - CI triggers (push, pull request)
+  - Scheduled triggers
+  - Manual triggers
+ - Stages
+  - Build stage
+  - Deploy stage
+  - Test stage
+ - Jobs
+  - Sequential jobs
+  - Parallel jobs
+  - Dependent jobs
+ - Tasks
+  - Script tasks
+  - Build tasks
+  - Deploy tasks
+  - Test tasks
+ - Variables
+  - Pipeline variables
+  - Variable groups
+  - Secret variables
+ - Artifacts
+  - Build artifacts
+  - Pipeline artifacts
+  - Published artifacts
+
+- Environments
+ - Development
+ - Staging
+ - Production
+ - Environment approvals
+ - Environment checks
+
+- Monitoring
+ - Application Insights
+ - Log Analytics
+ - Azure Monitor
+ - Pipeline run history
+ - Build and release notifications
+ - Dashboard metrics
+ - Alerting
+
+- Security
+ - Service connections
+ - Managed identities
+ - Access control (IAM)
+ - Branch policies
+ - Pull request policies
+ - Pipeline security scanning
+
+- Advanced DevOps Roadmap (Future Phase)
+ - Secrets & Identity Management
+  - Workload Identity Federation (OIDC) for service connections
+  - Azure Key Vault dynamic secrets retrieval
+ - Infrastructure as Code Lifecycle
+  - Static IaC analysis (Checkov, Tfsec, TFLint)
+  - Remote state management with locking in Azure Storage
+ - Container Security
+  - Azure Container Registry (ACR) for image hosting
+  - Container vulnerability scanning (Trivy, Defender)
+ - Zero Downtime Deployments
+  - Deployment slots swapping (App Services)
+  - Blue/green and canary deployment strategies
+ - Database Migrations
+  - Expand-contract migration pattern
+  - Migration tool integration (Flyway, Liquibase)
+ - DevSecOps & Quality Gates
+  - Dependency scanning (Software Composition Analysis - SCA)
+  - Dynamic App Security Testing (DAST)
+  - Performance and load testing (k6, JMeter)
